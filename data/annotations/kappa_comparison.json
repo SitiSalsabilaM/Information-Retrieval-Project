@@ -1,0 +1,36 @@
+{
+  "best_pair": {
+    "model_1": "qwen",
+    "model_2": "gemini",
+    "n_overlap": 1200,
+    "raw_agreement_pct": 86.92,
+    "cohen_kappa": 0.7841,
+    "interpretation": "Substantial"
+  },
+  "all_pairs": [
+    {
+      "model_1": "qwen",
+      "model_2": "gemini",
+      "n_overlap": 1200,
+      "raw_agreement_pct": 86.92,
+      "cohen_kappa": 0.7841,
+      "interpretation": "Substantial"
+    },
+    {
+      "model_1": "gpt-oss",
+      "model_2": "qwen",
+      "n_overlap": 1200,
+      "raw_agreement_pct": 86.58,
+      "cohen_kappa": 0.7779,
+      "interpretation": "Substantial"
+    },
+    {
+      "model_1": "gpt-oss",
+      "model_2": "gemini",
+      "n_overlap": 1200,
+      "raw_agreement_pct": 84.33,
+      "cohen_kappa": 0.744,
+      "interpretation": "Substantial"
+    }
+  ]
+}

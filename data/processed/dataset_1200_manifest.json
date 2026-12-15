@@ -1,0 +1,56 @@
+{
+  "output_file": "data\\processed\\dataset_1200.csv",
+  "sha256": "a2e4717c79319e9f8d8d6ca9b837bf5c3900dfc4f97b89718caa8ee5732431b5",
+  "total_rows": 1200,
+  "emotion_distribution": {
+    "Love": 200,
+    "Anger": 200,
+    "Joy": 200,
+    "Neutral": 200,
+    "Sad": 200,
+    "Fear": 200
+  },
+  "source_details": {
+    "source_repo": "https://github.com/Ricco48/Emotion-Dataset-from-Indonesian-Public-Opinion",
+    "random_seed": 42,
+    "samples_per_emotion": 200,
+    "raw_files": {
+      "AngerData.csv": {
+        "sha256": "fb2a36a02664c53cd6bfed2066dcde68403ed8734350e0219089c5389599c557",
+        "raw_count": 1130,
+        "unique_clean_count": 1119,
+        "duplicates_or_empty_removed": 11
+      },
+      "FearData.csv": {
+        "sha256": "e1c360c5b53136ec654f166779a86d4c3bffe774359ea4a5fd1e35c17285bce1",
+        "raw_count": 911,
+        "unique_clean_count": 902,
+        "duplicates_or_empty_removed": 9
+      },
+      "JoyData.csv": {
+        "sha256": "df269e070e22c2ed2b4b750e1f6437f8b5980a06a220a71dce4082a569cf17ea",
+        "raw_count": 1275,
+        "unique_clean_count": 1249,
+        "duplicates_or_empty_removed": 26
+      },
+      "LoveData.csv": {
+        "sha256": "ae4eeb0499e3edb15d36a166b7fd9e550650dfb4d7c081ed87102341c9fdf2bd",
+        "raw_count": 760,
+        "unique_clean_count": 750,
+        "duplicates_or_empty_removed": 10
+      },
+      "NeutralData.csv": {
+        "sha256": "6ee6f5b302c1bd7957020cc4d6677f537ba62c2c664dbb321f689aa0a9220b64",
+        "raw_count": 2001,
+        "unique_clean_count": 1981,
+        "duplicates_or_empty_removed": 20
+      },
+      "SadData.csv": {
+        "sha256": "01e73481c0cd047d452faf9c164c23bd1a62b98d35e8bbae192c69a823c88b51",
+        "raw_count": 1003,
+        "unique_clean_count": 980,
+        "duplicates_or_empty_removed": 23
+      }
+    }
+  }
+}
