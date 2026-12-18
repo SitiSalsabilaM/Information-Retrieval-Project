@@ -1,0 +1,102 @@
+{
+  "ablation_a1_chunking": {
+    "fixed": {
+      "num_chunks": 887,
+      "avg_chunk_chars": 204.5,
+      "n_eval_queries": 179,
+      "Recall@5": 0.0028,
+      "Recall@10": 0.0028,
+      "nDCG@10": 0.0013,
+      "MRR@10": 0.0011,
+      "avg_latency_ms": 1.53
+    },
+    "heading": {
+      "num_chunks": 862,
+      "avg_chunk_chars": 206.2,
+      "n_eval_queries": 179,
+      "Recall@5": 0.0056,
+      "Recall@10": 0.0112,
+      "nDCG@10": 0.0052,
+      "MRR@10": 0.0044,
+      "avg_latency_ms": 1.36
+    },
+    "hierarchical": {
+      "num_chunks": 862,
+      "avg_chunk_chars": 207.2,
+      "n_eval_queries": 179,
+      "Recall@5": 0.0028,
+      "Recall@10": 0.0084,
+      "nDCG@10": 0.0039,
+      "MRR@10": 0.0034,
+      "avg_latency_ms": 1.46
+    }
+  },
+  "ablation_a2_unfiltered_b2": {
+    "bm25": {
+      "n_eval_queries": 179,
+      "Recall@5": 0.0056,
+      "Recall@10": 0.0112,
+      "nDCG@10": 0.0052,
+      "MRR@10": 0.0044,
+      "avg_latency_ms": 1.58
+    },
+    "dense": {
+      "n_eval_queries": 179,
+      "Recall@5": 0.0,
+      "Recall@10": 0.0084,
+      "nDCG@10": 0.0032,
+      "MRR@10": 0.002,
+      "avg_latency_ms": 1.09
+    },
+    "hybrid": {
+      "n_eval_queries": 179,
+      "Recall@5": 0.0028,
+      "Recall@10": 0.0084,
+      "nDCG@10": 0.004,
+      "MRR@10": 0.0035,
+      "avg_latency_ms": 3.02
+    },
+    "hybrid_rerank": {
+      "n_eval_queries": 179,
+      "Recall@5": 0.0223,
+      "Recall@10": 0.0223,
+      "nDCG@10": 0.0236,
+      "MRR@10": 0.0335,
+      "avg_latency_ms": 3.06
+    }
+  },
+  "ablation_a2_metadata_filtered_b3": {
+    "bm25": {
+      "n_eval_queries": 179,
+      "Recall@5": 0.4791,
+      "Recall@10": 0.5973,
+      "nDCG@10": 0.4794,
+      "MRR@10": 0.5637,
+      "avg_latency_ms": 0.05
+    },
+    "dense": {
+      "n_eval_queries": 179,
+      "Recall@5": 0.4721,
+      "Recall@10": 0.5973,
+      "nDCG@10": 0.483,
+      "MRR@10": 0.5748,
+      "avg_latency_ms": 0.7
+    },
+    "hybrid": {
+      "n_eval_queries": 179,
+      "Recall@5": 0.4809,
+      "Recall@10": 0.5973,
+      "nDCG@10": 0.4814,
+      "MRR@10": 0.5677,
+      "avg_latency_ms": 0.67
+    },
+    "hybrid_rerank": {
+      "n_eval_queries": 179,
+      "Recall@5": 0.4884,
+      "Recall@10": 0.601,
+      "nDCG@10": 0.4832,
+      "MRR@10": 0.5668,
+      "avg_latency_ms": 0.83
+    }
+  }
+}

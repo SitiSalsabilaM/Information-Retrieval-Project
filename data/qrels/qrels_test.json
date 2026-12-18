@@ -1,0 +1,2038 @@
+{
+  "ID_0535": {
+    "query_id": "ID_0535",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.4": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1021": {
+    "query_id": "ID_1021",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Pasal-3.3": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0626": {
+    "query_id": "ID_0626",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0438": {
+    "query_id": "ID_0438",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0216": {
+    "query_id": "ID_0216",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0267": {
+    "query_id": "ID_0267",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0766": {
+    "query_id": "ID_0766",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0524": {
+    "query_id": "ID_0524",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-3.2": 2,
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.2": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1130": {
+    "query_id": "ID_1130",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0961": {
+    "query_id": "ID_0961",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0867": {
+    "query_id": "ID_0867",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0338": {
+    "query_id": "ID_0338",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0197": {
+    "query_id": "ID_0197",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1163": {
+    "query_id": "ID_1163",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1138": {
+    "query_id": "ID_1138",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.6": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0665": {
+    "query_id": "ID_0665",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Pasal-3.1": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0673": {
+    "query_id": "ID_0673",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1193": {
+    "query_id": "ID_1193",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2,
+      "Emosi-2.4": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0248": {
+    "query_id": "ID_0248",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0030": {
+    "query_id": "ID_0030",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.6": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0498": {
+    "query_id": "ID_0498",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.6": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0816": {
+    "query_id": "ID_0816",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2,
+      "Emosi-2.3": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0077": {
+    "query_id": "ID_0077",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0295": {
+    "query_id": "ID_0295",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0950": {
+    "query_id": "ID_0950",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0606": {
+    "query_id": "ID_0606",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0802": {
+    "query_id": "ID_0802",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0589": {
+    "query_id": "ID_0589",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0750": {
+    "query_id": "ID_0750",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0062": {
+    "query_id": "ID_0062",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1072": {
+    "query_id": "ID_1072",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0307": {
+    "query_id": "ID_0307",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0449": {
+    "query_id": "ID_0449",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1037": {
+    "query_id": "ID_1037",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0672": {
+    "query_id": "ID_0672",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0012": {
+    "query_id": "ID_0012",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1116": {
+    "query_id": "ID_1116",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0282": {
+    "query_id": "ID_0282",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0138": {
+    "query_id": "ID_0138",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0980": {
+    "query_id": "ID_0980",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.6": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1040": {
+    "query_id": "ID_1040",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1017": {
+    "query_id": "ID_1017",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0533": {
+    "query_id": "ID_0533",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0140": {
+    "query_id": "ID_0140",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0613": {
+    "query_id": "ID_0613",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0193": {
+    "query_id": "ID_0193",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0442": {
+    "query_id": "ID_0442",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0337": {
+    "query_id": "ID_0337",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0931": {
+    "query_id": "ID_0931",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0390": {
+    "query_id": "ID_0390",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1160": {
+    "query_id": "ID_1160",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1184": {
+    "query_id": "ID_1184",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0640": {
+    "query_id": "ID_0640",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2,
+      "Emosi-2.4": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0040": {
+    "query_id": "ID_0040",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0139": {
+    "query_id": "ID_0139",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1127": {
+    "query_id": "ID_1127",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-3.4": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.4": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0585": {
+    "query_id": "ID_0585",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0581": {
+    "query_id": "ID_0581",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0578": {
+    "query_id": "ID_0578",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1108": {
+    "query_id": "ID_1108",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0686": {
+    "query_id": "ID_0686",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1104": {
+    "query_id": "ID_1104",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2,
+      "Emosi-2.6": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0892": {
+    "query_id": "ID_0892",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0767": {
+    "query_id": "ID_0767",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Pasal-3.4": 2,
+      "Emosi-2.6": 2,
+      "Emosi-2.2": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0611": {
+    "query_id": "ID_0611",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0278": {
+    "query_id": "ID_0278",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.5": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0784": {
+    "query_id": "ID_0784",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0035": {
+    "query_id": "ID_0035",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0500": {
+    "query_id": "ID_0500",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1031": {
+    "query_id": "ID_1031",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0595": {
+    "query_id": "ID_0595",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Pasal-3.4": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0145": {
+    "query_id": "ID_0145",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0506": {
+    "query_id": "ID_0506",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0343": {
+    "query_id": "ID_0343",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0707": {
+    "query_id": "ID_0707",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0202": {
+    "query_id": "ID_0202",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0231": {
+    "query_id": "ID_0231",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0490": {
+    "query_id": "ID_0490",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0024": {
+    "query_id": "ID_0024",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Pasal-3.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0382": {
+    "query_id": "ID_0382",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-3.4": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.4": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0488": {
+    "query_id": "ID_0488",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.2": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0430": {
+    "query_id": "ID_0430",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-3.5": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0540": {
+    "query_id": "ID_0540",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0543": {
+    "query_id": "ID_0543",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0310": {
+    "query_id": "ID_0310",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0710": {
+    "query_id": "ID_0710",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0780": {
+    "query_id": "ID_0780",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0333": {
+    "query_id": "ID_0333",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0259": {
+    "query_id": "ID_0259",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.6": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0962": {
+    "query_id": "ID_0962",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.6": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0599": {
+    "query_id": "ID_0599",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0742": {
+    "query_id": "ID_0742",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1059": {
+    "query_id": "ID_1059",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2,
+      "Emosi-2.6": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0602": {
+    "query_id": "ID_0602",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0958": {
+    "query_id": "ID_0958",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0848": {
+    "query_id": "ID_0848",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0482": {
+    "query_id": "ID_0482",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0004": {
+    "query_id": "ID_0004",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1105": {
+    "query_id": "ID_1105",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0723": {
+    "query_id": "ID_0723",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0594": {
+    "query_id": "ID_0594",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.6": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0694": {
+    "query_id": "ID_0694",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0009": {
+    "query_id": "ID_0009",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1058": {
+    "query_id": "ID_1058",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0493": {
+    "query_id": "ID_0493",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0583": {
+    "query_id": "ID_0583",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0934": {
+    "query_id": "ID_0934",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1081": {
+    "query_id": "ID_1081",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1001": {
+    "query_id": "ID_1001",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.1": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0049": {
+    "query_id": "ID_0049",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.6": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0541": {
+    "query_id": "ID_0541",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1024": {
+    "query_id": "ID_1024",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-3.5": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0805": {
+    "query_id": "ID_0805",
+    "answerable": false,
+    "gold_sentiment": "Abstain",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.4": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1018": {
+    "query_id": "ID_1018",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0484": {
+    "query_id": "ID_0484",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0473": {
+    "query_id": "ID_0473",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0471": {
+    "query_id": "ID_0471",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0637": {
+    "query_id": "ID_0637",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.5": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1170": {
+    "query_id": "ID_1170",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1177": {
+    "query_id": "ID_1177",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0561": {
+    "query_id": "ID_0561",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1011": {
+    "query_id": "ID_1011",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Pasal-3.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0489": {
+    "query_id": "ID_0489",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-3.2": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0014": {
+    "query_id": "ID_0014",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0799": {
+    "query_id": "ID_0799",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0531": {
+    "query_id": "ID_0531",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0879": {
+    "query_id": "ID_0879",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0701": {
+    "query_id": "ID_0701",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0441": {
+    "query_id": "ID_0441",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0991": {
+    "query_id": "ID_0991",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1093": {
+    "query_id": "ID_1093",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0987": {
+    "query_id": "ID_0987",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0281": {
+    "query_id": "ID_0281",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0877": {
+    "query_id": "ID_0877",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0708": {
+    "query_id": "ID_0708",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0018": {
+    "query_id": "ID_0018",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2,
+      "Emosi-2.2": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1148": {
+    "query_id": "ID_1148",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0569": {
+    "query_id": "ID_0569",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0093": {
+    "query_id": "ID_0093",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0133": {
+    "query_id": "ID_0133",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.4": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0567": {
+    "query_id": "ID_0567",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0284": {
+    "query_id": "ID_0284",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Pasal-3.3": 2,
+      "Emosi-2.6": 2,
+      "Emosi-2.3": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0868": {
+    "query_id": "ID_0868",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0199": {
+    "query_id": "ID_0199",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0850": {
+    "query_id": "ID_0850",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.6": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0487": {
+    "query_id": "ID_0487",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1097": {
+    "query_id": "ID_1097",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1125": {
+    "query_id": "ID_1125",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0435": {
+    "query_id": "ID_0435",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0947": {
+    "query_id": "ID_0947",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0886": {
+    "query_id": "ID_0886",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1196": {
+    "query_id": "ID_1196",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0917": {
+    "query_id": "ID_0917",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2,
+      "Emosi-2.5": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0326": {
+    "query_id": "ID_0326",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0238": {
+    "query_id": "ID_0238",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0521": {
+    "query_id": "ID_0521",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.5": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1061": {
+    "query_id": "ID_1061",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0098": {
+    "query_id": "ID_0098",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0364": {
+    "query_id": "ID_0364",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1062": {
+    "query_id": "ID_1062",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1044": {
+    "query_id": "ID_1044",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-3.3": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1137": {
+    "query_id": "ID_1137",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0885": {
+    "query_id": "ID_0885",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.6": 2,
+      "Emosi-2.5": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0843": {
+    "query_id": "ID_0843",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1075": {
+    "query_id": "ID_1075",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.6": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0314": {
+    "query_id": "ID_0314",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0763": {
+    "query_id": "ID_0763",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0520": {
+    "query_id": "ID_0520",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0461": {
+    "query_id": "ID_0461",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0924": {
+    "query_id": "ID_0924",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.1": 2,
+      "Emosi-2.6": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0804": {
+    "query_id": "ID_0804",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-3.1": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0174": {
+    "query_id": "ID_0174",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Anger",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.3": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0936": {
+    "query_id": "ID_0936",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0257": {
+    "query_id": "ID_0257",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1123": {
+    "query_id": "ID_1123",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Sad",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.5": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0312": {
+    "query_id": "ID_0312",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Joy",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0618": {
+    "query_id": "ID_0618",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_1147": {
+    "query_id": "ID_1147",
+    "answerable": true,
+    "gold_sentiment": "Negative",
+    "gold_emotion": "Fear",
+    "relevant_docs": {
+      "Pasal-2.2": 2,
+      "Emosi-2.4": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0683": {
+    "query_id": "ID_0683",
+    "answerable": true,
+    "gold_sentiment": "Neutral",
+    "gold_emotion": "Neutral",
+    "relevant_docs": {
+      "Pasal-2.3": 2,
+      "Pasal-3.3": 2,
+      "Emosi-2.6": 2
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  },
+  "ID_0939": {
+    "query_id": "ID_0939",
+    "answerable": true,
+    "gold_sentiment": "Positive",
+    "gold_emotion": "Love",
+    "relevant_docs": {
+      "Pasal-2.1": 2,
+      "Emosi-2.2": 2,
+      "Emosi-2.1": 1
+    },
+    "annotation_rule": "guideline_v1.0 + emotion_guideline_v1.0"
+  }
+}

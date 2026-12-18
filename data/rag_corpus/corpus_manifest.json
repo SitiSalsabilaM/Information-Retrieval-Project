@@ -1,0 +1,7 @@
+{
+  "total_documents": 862,
+  "policy_documents": 22,
+  "train_example_documents": 840,
+  "sha256": "7589752d60eb546f6171791edf2e07c019acb842204490e81a4809cbf3abf983",
+  "leakage_check": "train_only_no_dev_no_test"
+}

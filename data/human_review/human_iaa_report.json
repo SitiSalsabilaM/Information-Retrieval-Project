@@ -1,0 +1,7 @@
+{
+  "n_reviewed": 180,
+  "raw_agreement_pct": 94.44,
+  "human_cohen_kappa": 0.9086,
+  "n_conflicts": 10,
+  "conflict_log_file": "data\\human_review\\test_disagreement_log.csv"
+}

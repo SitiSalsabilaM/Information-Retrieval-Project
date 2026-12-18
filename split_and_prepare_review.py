@@ -38,8 +38,17 @@ def sha256_file(path: Path) -> str:
 
 
 def load_csv(path: Path) -> list[dict]:
-    with open(path, "r", encoding="utf-8", newline="") as f:
-        return list(csv.DictReader(f))
+    with open(path, "r", encoding="utf-8-sig", errors="replace", newline="") as f:
+        sample = f.read(2048)
+        f.seek(0)
+        first_line = sample.splitlines()[0] if sample else ""
+        if ";" in first_line and "," not in first_line:
+            delimiter = ";"
+        elif "\t" in first_line and "," not in first_line:
+            delimiter = "\t"
+        else:
+            delimiter = ","
+        return list(csv.DictReader(f, delimiter=delimiter))
 
 
 def write_csv(path: Path, rows: list[dict], fieldnames: list[str]) -> None:
