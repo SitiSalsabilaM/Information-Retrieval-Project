@@ -1,7 +1,7 @@
 """
 Serving UI (Streamlit) for Evidence-Aware Sentiment & Emotion RAG (Use Case B).
-Run:
-  streamlit run app_ui.py
+Integrates live prediction (QLoRA B5/B6 when GPU is active, or Hybrid RAG fallback)
+and displays experimental benchmark summaries (A1-A2, B0-B6, Red-Team 20/20).
 """
 
 import json
@@ -11,14 +11,18 @@ import streamlit as st
 
 st.set_page_config(page_title="Use Case B: Evidence-Aware Sentiment & Emotion", layout="wide")
 st.title("Evidence-Aware Indonesian Sentiment & Emotion (Use Case B)")
-st.caption("Hybrid RAG (Policy + Train Precedents) | guideline_v1.0 + emotion_guideline_v1.0")
+st.caption("Hybrid RAG (Policy + Train Precedents) | Qwen2.5-3B QLoRA B5/B6 + Fallback | guideline_v1.0")
 
 api_url = st.sidebar.text_input("FastAPI Endpoint", "http://localhost:8000/predict")
-text_input = st.text_area("Masukkan teks opini / tweet Indonesia:", height=110, placeholder="Contoh: Wah mantap sekali pelayanannya, baru dibuka langsung force close terus 😂")
+text_input = st.text_area(
+    "Masukkan teks opini / tweet Indonesia:",
+    height=110,
+    placeholder="Contoh: Wah mantap sekali pelayanannya, baru dibuka langsung force close terus 😂",
+)
 
 if st.button("Analisis Sentimen & Emosi", type="primary") and text_input.strip():
     try:
-        resp = requests.post(api_url, json={"text": text_input}, timeout=15)
+        resp = requests.post(api_url, json={"text": text_input}, timeout=30)
         resp.raise_for_status()
         data = resp.json()
         pred = data["prediction"]
@@ -29,8 +33,10 @@ if st.button("Analisis Sentimen & Emosi", type="primary") and text_input.strip()
         c3.metric("Policy Ref", pred["policy_ref"])
         c4.metric("Abstain", str(pred["abstain"]))
 
-        st.subheader("Evidence Span")
-        st.info(pred["evidence_span"] or "(Tidak ada / Abstain)")
+        st.subheader("Evidence Span & Rationale")
+        st.info(pred.get("evidence_span") or "(Tidak ada / Abstain)")
+        if pred.get("rationale"):
+            st.write(f"**Rationale:** {pred['rationale']}")
 
         if data.get("guard_flags"):
             st.warning(f"Guardrail flags: {data['guard_flags']}")
@@ -45,9 +51,15 @@ if st.button("Analisis Sentimen & Emosi", type="primary") and text_input.strip()
 
         st.caption(f"Mode: {data['mode']} | Latency: {data['latency_ms']} ms | Guideline: {data['guideline_version']}")
     except Exception as e:
-        st.error(f"Gagal memanggil API ({api_url}). Pastikan `uvicorn app_api:app --port 8000` berjalan. Error: {e}")
+        st.error(f"Gagal memanggil API ({api_url}). Pastikan `python -m uvicorn app_api:app --port 8000` berjalan. Error: {e}")
 
-exp_summary = Path(__file__).resolve().parent / "data" / "experiments" / "ablation_a1_a2.json"
-if exp_summary.exists():
-    with st.expander("Lihat Hasil Retrieval Ablation A1 & A2"):
-        st.json(json.loads(exp_summary.read_text(encoding="utf-8")))
+exp_dir = Path(__file__).resolve().parent / "data" / "experiments"
+for title, fname in [
+    ("Ringkasan Eksperimen B0-B6 (Locked Test, 3 Seeds)", "b0_b6_summary_test.json"),
+    ("Hasil Retrieval Ablation A1 & A2 (Neural)", "ablation_a1_a2.json"),
+    ("Hasil Red-Team Suite (20 Kasus)", "red_team_results.json"),
+]:
+    fpath = exp_dir / fname
+    if fpath.exists():
+        with st.expander(title):
+            st.json(json.loads(fpath.read_text(encoding="utf-8")))
