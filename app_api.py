@@ -120,6 +120,7 @@ def fallback_predict(text: str, retrieved_pol: list[dict], retrieved_trn: list[d
             "policy_ref": "Pasal-2.4",
             "rationale": "Teks di luar cakupan atau tidak mengandung karakter bermakna (Pasal-2.4).",
             "abstain": True,
+            "sentiment_probs": {"Abstain": 100.0, "Positive": 0.0, "Negative": 0.0, "Neutral": 0.0},
         }
 
     pos_words = ["suka", "seneng", "senang", "bagus", "mantap", "semangat", "alhamdulillah", "sayang", "cinta", "enak", "hebat"]
@@ -131,16 +132,20 @@ def fallback_predict(text: str, retrieved_pol: list[dict], retrieved_trn: list[d
         sent = "Negative"
         emo = "Sad" if any(w in low for w in ["sedih", "kecewa"]) else ("Fear" if any(w in low for w in ["takut", "ngeri"]) else "Anger")
         ev = n_hits[0]
+        probs = {"Negative": 78.0, "Neutral": 14.0, "Positive": 8.0, "Abstain": 0.0}
     elif len(p_hits) > len(n_hits):
         sent = "Positive"
         emo = "Love" if any(w in low for w in ["sayang", "cinta"]) else "Joy"
         ev = p_hits[0]
+        probs = {"Positive": 78.0, "Neutral": 14.0, "Negative": 8.0, "Abstain": 0.0}
     elif retrieved_trn:
         sent = retrieved_trn[0].get("sentiment", "Neutral")
         emo = retrieved_trn[0].get("emotion", "Neutral")
         ev = text[:40]
+        probs = {k: (65.0 if k == sent else (17.5 if k != "Abstain" else 0.0)) for k in ("Positive", "Negative", "Neutral", "Abstain")}
     else:
         sent, emo, ev = "Neutral", "Neutral", text[:40]
+        probs = {"Neutral": 70.0, "Positive": 15.0, "Negative": 15.0, "Abstain": 0.0}
 
     pol_ref = retrieved_pol[0]["doc_id"] if retrieved_pol else "Pasal-2.3"
     return {
@@ -150,6 +155,7 @@ def fallback_predict(text: str, retrieved_pol: list[dict], retrieved_trn: list[d
         "policy_ref": pol_ref,
         "rationale": f"Prediksi fallback berbasis {pol_ref} dan preseden train.",
         "abstain": False,
+        "sentiment_probs": probs,
     }
 
 
@@ -166,17 +172,50 @@ def qlora_b6_predict(engine, clean_text: str, retrieved_pol: list[dict], retriev
     prompt = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
     with torch.no_grad():
-        out = model.generate(**inputs, max_new_tokens=180, do_sample=False, pad_token_id=tokenizer.eos_token_id)
-    raw = tokenizer.decode(out[0][inputs["input_ids"].shape[1] :], skip_special_tokens=True)
+        out = model.generate(
+            **inputs,
+            max_new_tokens=180,
+            do_sample=False,
+            output_scores=True,
+            return_dict_in_generate=True,
+            pad_token_id=tokenizer.eos_token_id,
+        )
+    gen_ids = out.sequences[0][inputs["input_ids"].shape[1] :]
+    raw = tokenizer.decode(gen_ids, skip_special_tokens=True)
     m = re.search(r"\{.*\}", raw, re.DOTALL)
     data = json.loads(m.group(0) if m else raw)
+    pred_sent = str(data.get("sentiment", "Neutral")).capitalize()
+
+    # Non-invasive soft classification: read softmax probs at the sentiment token step
+    probs = {k: 0.0 for k in ("Positive", "Negative", "Neutral", "Abstain")}
+    try:
+        for step_idx, tok_id in enumerate(gen_ids):
+            tok_str = tokenizer.decode([int(tok_id)]).strip().lower()
+            matched_cls = next((c for c in probs if tok_str.startswith(c.lower()[:3])), None)
+            if matched_cls and step_idx < len(out.scores):
+                logits = out.scores[step_idx][0]
+                cls_logits = []
+                for cls_name in probs:
+                    cand_ids = tokenizer.encode(cls_name, add_special_tokens=False)
+                    cls_logits.append(float(logits[cand_ids[0]]) if cand_ids else -1e9)
+                t_logits = torch.tensor(cls_logits)
+                soft = torch.softmax(t_logits, dim=0).tolist()
+                probs = {k: round(v * 100.0, 2) for k, v in zip(probs.keys(), soft)}
+                break
+    except Exception:
+        pass
+
+    if sum(probs.values()) == 0.0:
+        probs = {k: (100.0 if k == pred_sent else 0.0) for k in probs}
+
     return {
-        "sentiment": str(data.get("sentiment", "Neutral")).capitalize(),
+        "sentiment": pred_sent,
         "emotion": str(data.get("emotion", "Neutral")).capitalize(),
         "evidence_span": str(data.get("evidence_span", "")).strip(),
         "policy_ref": str(data.get("policy_ref", "Pasal-2.3")).strip(),
         "rationale": str(data.get("rationale", "")).strip(),
         "abstain": bool(data.get("abstain", False)),
+        "sentiment_probs": probs,
     }
 
 
@@ -226,8 +265,8 @@ def predict(req: PredictRequest):
         "guard_flags": guard_flags,
         "guideline_version": "guideline_v1.0 + emotion_guideline_v1.0",
         "prediction": pred,
-        "retrieved_policies": [{"doc_id": d["doc_id"], "title": d.get("title", "")} for d in retrieved_pol],
-        "retrieved_precedents": [{"doc_id": d["doc_id"], "emotion": d.get("emotion"), "sentiment": d.get("sentiment")} for d in retrieved_trn],
+        "retrieved_policies": [{"doc_id": d["doc_id"], "title": d.get("title", ""), "excerpt": d["text"][:220]} for d in retrieved_pol],
+        "retrieved_precedents": [{"doc_id": d["doc_id"], "emotion": d.get("emotion"), "sentiment": d.get("sentiment"), "text": d["text"][:220]} for d in retrieved_trn],
         "mode": mode,
         "retriever_type": RETRIEVER_TYPE,
         "latency_ms": lat_ms,
