@@ -14,6 +14,7 @@ import re
 import time
 from pathlib import Path
 from fastapi import FastAPI
+from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
 
 from rag_retrieval import (
@@ -216,6 +217,25 @@ def qlora_b6_predict(engine, clean_text: str, retrieved_pol: list[dict], retriev
         "rationale": str(data.get("rationale", "")).strip(),
         "abstain": bool(data.get("abstain", False)),
         "sentiment_probs": probs,
+    }
+
+
+@app.get("/", response_class=HTMLResponse)
+def serve_ui():
+    html_path = BASE_DIR / "templates" / "index.html"
+    return HTMLResponse(content=html_path.read_text(encoding="utf-8"))
+
+
+@app.get("/benchmarks")
+def benchmarks():
+    exp_dir = BASE_DIR / "data" / "experiments"
+    def read_json(name: str):
+        p = exp_dir / name
+        return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+    return {
+        "b0_b6": read_json("b0_b6_summary_test.json"),
+        "a1_a2": read_json("ablation_a1_a2.json"),
+        "red_team": read_json("red_team_results.json"),
     }
 
 
