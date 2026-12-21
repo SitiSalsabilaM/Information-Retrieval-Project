@@ -166,12 +166,21 @@ def build_chunk_variants(base_docs: list[dict]) -> dict[str, list[dict]]:
     # 2. Heading-aware (already in corpus_documents.jsonl)
     heading_docs = list(base_docs)
 
-    # 3. Hierarchical (policy chunks enriched with parent-level summary header)
+    # 3. Hierarchical (parent category summary + child clause + keywords)
     hier_docs = []
     for d in policy_docs:
-        parent = "Aturan Sentimen Utama" if d["policy_type"] == "sentiment" else "Aturan & Leksikon Emosi"
+        if d["policy_type"] == "sentiment":
+            parent = (
+                "Kategori Sentimen (guideline_v1.0): Positive, Negative, Neutral, Abstain; "
+                "aturan campuran (Pasal-3.1), sarkasme (Pasal-3.2), pertanyaan (Pasal-3.3), slang/emoji (Pasal-3.4)."
+            )
+        else:
+            parent = (
+                "Kategori Emosi (emotion_guideline_v1.0): Love, Joy, Anger, Fear, Sad, Neutral "
+                "berbasis hierarki kata bahasa Indonesia Riccosan (2022/2023) & PRDECT-ID (2022)."
+            )
         enriched = dict(d)
-        enriched["text"] = f"[{parent} | {d['doc_id']}] {d['text']}"
+        enriched["text"] = f"[HIERARCHY: {parent}]\n[SECTION: {d['doc_id']} - {d.get('title','')}]\n{d['text']}"
         hier_docs.append(enriched)
     hier_docs.extend(train_docs)
 
@@ -270,23 +279,24 @@ def main():
     cross_encoder = None
     if args.use_neural:
         from sentence_transformers import CrossEncoder
-        print("Memuat CrossEncoder reranker (BAAI/bge-reranker-base)...")
-        cross_encoder = CrossEncoder("BAAI/bge-reranker-base")
+        print("Memuat CrossEncoder reranker multilingual (BAAI/bge-reranker-v2-m3)...")
+        cross_encoder = CrossEncoder("BAAI/bge-reranker-v2-m3")
 
-    # === ABLATION A1: Chunking (fixed vs heading vs hierarchical) using BM25 ===
-    print("\n=== ABLATION A1: Chunking (BM25) ===")
+    # === ABLATION A1: Chunking (fixed vs heading vs hierarchical) on Policy Index (BM25) ===
+    print("\n=== ABLATION A1: Chunking pada Policy Index (BM25) ===")
     chunk_variants = build_chunk_variants(base_docs)
     a1_results = {}
     for cname, cdocs in chunk_variants.items():
-        bm25 = BM25Index(cdocs)
-        metrics = evaluate_retrieval(queries, qrels, cdocs, bm25.search)
-        avg_ctx_len = round(sum(len(d["text"]) for d in cdocs) / max(1, len(cdocs)), 1)
+        pol_only = [d for d in cdocs if d["doc_type"] == "policy"]
+        bm25 = BM25Index(pol_only)
+        metrics = evaluate_retrieval(queries, qrels, pol_only, bm25.search)
+        avg_ctx_len = round(sum(len(d["text"]) for d in pol_only) / max(1, len(pol_only)), 1)
         a1_results[cname] = {
-            "num_chunks": len(cdocs),
+            "num_policy_chunks": len(pol_only),
             "avg_chunk_chars": avg_ctx_len,
             **metrics,
         }
-        print(f"A1 [{cname:12s}] chunks={len(cdocs):4d} | {metrics}")
+        print(f"A1 [{cname:12s}] policy_chunks={len(pol_only):3d} | {metrics}")
 
     # === ABLATION A2: BM25 vs Dense vs Hybrid vs Hybrid+Rerank on heading corpus ===
     print("\n=== ABLATION A2a: Full 862 Docs Tanpa Metadata Filter (Gaya B2) ===")

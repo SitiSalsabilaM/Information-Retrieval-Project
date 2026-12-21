@@ -16,7 +16,13 @@ from pathlib import Path
 from fastapi import FastAPI
 from pydantic import BaseModel
 
-from rag_retrieval import BM25Index, TfidfDenseFallback, metadata_policy_rerank, rrf_fusion
+from rag_retrieval import (
+    BM25Index,
+    NeuralDenseIndex,
+    TfidfDenseFallback,
+    metadata_policy_rerank,
+    rrf_fusion,
+)
 from red_team_suite import sanitize_and_guard_text, validate_tool_call
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -25,7 +31,7 @@ LOG_PATH = BASE_DIR / "data" / "experiments" / "serving_logs.jsonl"
 ADAPTER_DIR = BASE_DIR / "models" / "qwen25_3b_qlora_b5"
 BASE_MODEL_ID = "Qwen/Qwen2.5-3B-Instruct"
 
-app = FastAPI(title="Evidence-Aware Sentiment & Emotion API (Use Case B)", version="2.0")
+app = FastAPI(title="Evidence-Aware Sentiment & Emotion API (Use Case B)", version="2.1")
 
 with open(CORPUS_JSONL, "r", encoding="utf-8") as f:
     ALL_DOCS = [json.loads(line) for line in f if line.strip()]
@@ -34,9 +40,22 @@ POLICY_DOCS = [d for d in ALL_DOCS if d["doc_type"] == "policy"]
 TRAIN_DOCS = [d for d in ALL_DOCS if d["doc_type"] == "train_example"]
 
 BM25_POL = BM25Index(POLICY_DOCS)
-DENSE_POL = TfidfDenseFallback(POLICY_DOCS)
 BM25_TRN = BM25Index(TRAIN_DOCS)
-DENSE_TRN = TfidfDenseFallback(TRAIN_DOCS)
+
+try:
+    import torch as _torch
+    _HAS_CUDA = _torch.cuda.is_available()
+except Exception:
+    _HAS_CUDA = False
+
+if _HAS_CUDA:
+    DENSE_POL = NeuralDenseIndex(POLICY_DOCS)
+    DENSE_TRN = NeuralDenseIndex(TRAIN_DOCS)
+    RETRIEVER_TYPE = "neural_e5_hybrid"
+else:
+    DENSE_POL = TfidfDenseFallback(POLICY_DOCS)
+    DENSE_TRN = TfidfDenseFallback(TRAIN_DOCS)
+    RETRIEVER_TYPE = "tfidf_hybrid"
 
 # Lazy/optional QLoRA B5+B6 GPU model loader
 _LLM_ENGINE = None
@@ -166,10 +185,12 @@ def health():
     engine = get_llm_engine()
     return {
         "status": "ok",
+        "cuda_available": _HAS_CUDA,
         "corpus_docs": len(ALL_DOCS),
         "adapter_present": ADAPTER_DIR.exists(),
         "llm_status": _LLM_STATUS,
         "active_mode": "b6_guarded_qlora_qwen25_3b" if engine else "hybrid_rag_fallback",
+        "retriever_type": RETRIEVER_TYPE,
         "guideline_version": "guideline_v1.0 + emotion_guideline_v1.0",
     }
 
@@ -208,6 +229,7 @@ def predict(req: PredictRequest):
         "retrieved_policies": [{"doc_id": d["doc_id"], "title": d.get("title", "")} for d in retrieved_pol],
         "retrieved_precedents": [{"doc_id": d["doc_id"], "emotion": d.get("emotion"), "sentiment": d.get("sentiment")} for d in retrieved_trn],
         "mode": mode,
+        "retriever_type": RETRIEVER_TYPE,
         "latency_ms": lat_ms,
     }
 

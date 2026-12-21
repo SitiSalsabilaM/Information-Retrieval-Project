@@ -1,7 +1,7 @@
 """
 Serving UI (Streamlit) for Evidence-Aware Sentiment & Emotion RAG (Use Case B).
-Integrates live prediction (QLoRA B5/B6 when GPU is active, or Hybrid RAG fallback)
-and displays experimental benchmark summaries (A1-A2, B0-B6, Red-Team 20/20).
+Checks /health on startup so the user immediately sees whether GPU QLoRA B5/B6
++ Neural RAG or CPU Fallback mode is active.
 """
 
 import json
@@ -13,7 +13,38 @@ st.set_page_config(page_title="Use Case B: Evidence-Aware Sentiment & Emotion", 
 st.title("Evidence-Aware Indonesian Sentiment & Emotion (Use Case B)")
 st.caption("Hybrid RAG (Policy + Train Precedents) | Qwen2.5-3B QLoRA B5/B6 + Fallback | guideline_v1.0")
 
-api_url = st.sidebar.text_input("FastAPI Endpoint", "http://localhost:8000/predict")
+api_base = st.sidebar.text_input("FastAPI Base URL", "http://localhost:8000").rstrip("/")
+health_url = f"{api_base}/health"
+predict_url = f"{api_base}/predict"
+
+# Hardware & Model Mode Indicator via /health
+try:
+    h_resp = requests.get(health_url, timeout=5)
+    h_resp.raise_for_status()
+    h = h_resp.json()
+    active_mode = h.get("active_mode", "unknown")
+    retriever = h.get("retriever_type", "unknown")
+    cuda_ok = h.get("cuda_available", False)
+    adapter_ok = h.get("adapter_present", False)
+    llm_status = h.get("llm_status", "")
+
+    if active_mode == "b6_guarded_qlora_qwen25_3b":
+        st.success(
+            f"**GPU Mode Aktif:** Menggunakan **Qwen2.5-3B + QLoRA B5/B6** (`{active_mode}`) "
+            f"dengan retriever **`{retriever}`**."
+        )
+    else:
+        st.warning(
+            f"**CPU Fallback Mode Aktif (`{active_mode}` | `{retriever}`):** "
+            f"GPU CUDA={'Ada' if cuda_ok else 'Tidak ada'}, Adapter QLoRA={'Ada' if adapter_ok else 'Tidak ada'} "
+            f"(`{llm_status}`). Hasil prediksi saat ini memakai *fallback* kata kunci & preseden (akurasi lebih rendah dibanding model QLoRA GPU)."
+        )
+    st.sidebar.json(h)
+except Exception as e:
+    st.error(
+        f"Backend API di `{api_base}` belum aktif. Jalankan `python -m uvicorn app_api:app --port 8000` terlebih dahulu. ({e})"
+    )
+
 text_input = st.text_area(
     "Masukkan teks opini / tweet Indonesia:",
     height=110,
@@ -22,7 +53,7 @@ text_input = st.text_area(
 
 if st.button("Analisis Sentimen & Emosi", type="primary") and text_input.strip():
     try:
-        resp = requests.post(api_url, json={"text": text_input}, timeout=30)
+        resp = requests.post(predict_url, json={"text": text_input}, timeout=30)
         resp.raise_for_status()
         data = resp.json()
         pred = data["prediction"]
@@ -49,9 +80,12 @@ if st.button("Analisis Sentimen & Emosi", type="primary") and text_input.strip()
             st.subheader("Retrieved Train Precedents")
             st.json(data["retrieved_precedents"])
 
-        st.caption(f"Mode: {data['mode']} | Latency: {data['latency_ms']} ms | Guideline: {data['guideline_version']}")
+        st.caption(
+            f"Mode: {data['mode']} | Retriever: {data.get('retriever_type', '-')} | "
+            f"Latency: {data['latency_ms']} ms | Guideline: {data['guideline_version']}"
+        )
     except Exception as e:
-        st.error(f"Gagal memanggil API ({api_url}). Pastikan `python -m uvicorn app_api:app --port 8000` berjalan. Error: {e}")
+        st.error(f"Gagal memanggil API ({predict_url}). Error: {e}")
 
 exp_dir = Path(__file__).resolve().parent / "data" / "experiments"
 for title, fname in [
