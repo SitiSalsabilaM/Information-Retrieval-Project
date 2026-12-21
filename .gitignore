@@ -1,7 +1,6 @@
 api_keys.json
 *.env
 *.zip
-*.safetensors
 models/*/checkpoints/
 __pycache__/
 *.pyc
