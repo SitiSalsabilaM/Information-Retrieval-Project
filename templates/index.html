@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Evidence-Aware Indonesian Sentiment & Emotion</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #EEF4FB;
@@ -19,7 +19,7 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
       background: linear-gradient(180deg, #E3EEF9 0%, #F2F7FC 45%, #EAF2FB 100%);
       color: var(--text);
       min-height: 100vh;
@@ -434,6 +434,17 @@
 
   <script>
     const esc = (s) => String(s ?? "").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    const renderMd = (raw) => {
+      let s = esc(raw || "");
+      s = s.replace(/\$\\rightarrow\$/g, "→");
+      s = s.replace(/^#{1,4}\s*/gm, "");
+      s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+      s = s.replace(/\*(.+?)\*/g, "<em>$1</em>");
+      s = s.replace(/`([^`]+)`/g, '<code style="background:#EEF4FB;padding:1px 5px;border-radius:4px;font-size:0.82em;">$1</code>');
+      s = s.replace(/^\s*-\s+/gm, "• ");
+      s = s.replace(/\n/g, "<br>");
+      return s;
+    };
 
     // Side Drawer Toggle
     const drawer = document.getElementById("sideDrawer");
@@ -537,7 +548,7 @@
 
         let polHtml = `<div class="label-sm">Pasal Kebijakan Terambil</div>`;
         (data.retrieved_policies || []).forEach(pol => {
-          polHtml += `<div class="ref-item"><div class="ref-head">${esc(pol.doc_id)} — ${esc(pol.title)}</div><div class="ref-body">${esc(pol.excerpt || "")}</div></div>`;
+          polHtml += `<div class="ref-item"><div class="ref-head">${esc(pol.doc_id)} — ${esc(pol.title)}</div><div class="ref-body">${renderMd(pol.excerpt || "")}</div></div>`;
         });
         document.getElementById("policyCard").innerHTML = polHtml;
 

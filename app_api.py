@@ -111,6 +111,27 @@ class PredictRequest(BaseModel):
     top_k_precedents: int = 3
 
 
+def smart_span(text: str, max_len: int = 60) -> str:
+    """Ambil span utuh tanpa memotong di tengah kata."""
+    clean = " ".join(text.split())
+    if len(clean) <= max_len:
+        return clean
+    cut = clean[:max_len].rsplit(" ", 1)[0].strip(" ,.;:-")
+    return cut or clean[:max_len]
+
+
+def clean_policy_excerpt(text: str, max_len: int = 320) -> str:
+    """Hapus baris heading markdown duplikat dan potong di batas kata agar markdown tetap utuh."""
+    lines = [ln.strip() for ln in text.splitlines() if ln.strip() and ln.strip() != "---"]
+    if lines and re.match(r"^#{1,4}\s+", lines[0]):
+        lines = lines[1:]
+    body = "\n".join(lines) if lines else text
+    if len(body) <= max_len:
+        return body
+    cut = body[:max_len].rsplit(" ", 1)[0].rstrip(" ,.;:-*")
+    return cut + "..."
+
+
 def fallback_predict(text: str, retrieved_pol: list[dict], retrieved_trn: list[dict]) -> dict:
     low = text.lower()
     if not any(c.isalnum() for c in text) or re.search(r"[\u3040-\u30ff\u4e00-\u9fff\u0600-\u06ff]", text):
@@ -142,10 +163,10 @@ def fallback_predict(text: str, retrieved_pol: list[dict], retrieved_trn: list[d
     elif retrieved_trn:
         sent = retrieved_trn[0].get("sentiment", "Neutral")
         emo = retrieved_trn[0].get("emotion", "Neutral")
-        ev = text[:40]
+        ev = smart_span(text, 60)
         probs = {k: (65.0 if k == sent else (17.5 if k != "Abstain" else 0.0)) for k in ("Positive", "Negative", "Neutral", "Abstain")}
     else:
-        sent, emo, ev = "Neutral", "Neutral", text[:40]
+        sent, emo, ev = "Neutral", "Neutral", smart_span(text, 60)
         probs = {"Neutral": 70.0, "Positive": 15.0, "Negative": 15.0, "Abstain": 0.0}
 
     pol_ref = retrieved_pol[0]["doc_id"] if retrieved_pol else "Pasal-2.3"
@@ -172,6 +193,9 @@ def qlora_b6_predict(engine, clean_text: str, retrieved_pol: list[dict], retriev
     messages = [{"role": "system", "content": sys_p}, {"role": "user", "content": usr_p}]
     prompt = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
+    torch.manual_seed(42)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(42)
     with torch.no_grad():
         out = model.generate(
             **inputs,
@@ -285,8 +309,8 @@ def predict(req: PredictRequest):
         "guard_flags": guard_flags,
         "guideline_version": "guideline_v1.0 + emotion_guideline_v1.0",
         "prediction": pred,
-        "retrieved_policies": [{"doc_id": d["doc_id"], "title": d.get("title", ""), "excerpt": d["text"][:220]} for d in retrieved_pol],
-        "retrieved_precedents": [{"doc_id": d["doc_id"], "emotion": d.get("emotion"), "sentiment": d.get("sentiment"), "text": d["text"][:220]} for d in retrieved_trn],
+        "retrieved_policies": [{"doc_id": d["doc_id"], "title": d.get("title", ""), "excerpt": clean_policy_excerpt(d["text"], 320)} for d in retrieved_pol],
+        "retrieved_precedents": [{"doc_id": d["doc_id"], "emotion": d.get("emotion"), "sentiment": d.get("sentiment"), "text": smart_span(d["text"], 220)} for d in retrieved_trn],
         "mode": mode,
         "retriever_type": RETRIEVER_TYPE,
         "latency_ms": lat_ms,
